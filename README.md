@@ -141,5 +141,5 @@ Config.Holsters = {
 
 ## Credits
 
-- **I_AM_FULLYCRX** — Unified rewrite, multi-framework & inventory integration, NUI audio fix
-- **Stevie Wonder** — Original holster animation & sound concept
+- **I_AM_FULLYCRX** — Helper/rewriter, added multi-framework & inventory integration, NUI audio fix
+- **Steve1** — Original holster animation & sound concept
